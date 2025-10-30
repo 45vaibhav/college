@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058731291017",
+    "project_id": "college-f7365",
+    "storage_bucket": "college-f7365.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058731291017:android:d514433516e63e101ab158",
+        "android_client_info": {
+          "package_name": "com.example.college"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCs1dotQjRWC3Wn7SHdOoU7OKi53r4o9kM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
